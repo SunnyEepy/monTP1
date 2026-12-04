@@ -1,0 +1,283 @@
+/* Couleurs
+#035AA6
+#03588C
+#72CEF2
+#F2D852
+#BF913B
+rgb(195, 233, 255)
+*/
+
+/*Ce qui est appliqué partout !!*/
+#cont-p-imgs {
+  /*background-color: yellow;*/
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 15px;
+}
+#cont-p {
+  /*background-color: #fff;*/
+  width: 45%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#cont-p p {
+  margin: 10px;
+}
+
+#cont-imgs {
+  /*background-color: #dda28b;*/
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h2 {
+  text-align: left;
+}
+
+#cont-imgs-1 {
+  /*background-color: #dda28b;*/
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#nourriture img {
+  height: auto;
+  width: 20%;
+}
+
+#predateurs {
+  height: auto;
+  width: 30%;
+}
+
+figcaption {
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+figure {
+  text-align: center;
+}
+
+h2 {
+  background-color: rgb(49, 123, 219);
+  padding: 6px;
+  border: 2px solid yellow;
+  border-radius: 20px;
+  color: #97e1ff;
+  width: fit-content;
+  position: sticky;
+  top: 15px;
+}
+
+p {
+  color: white;
+}
+
+/*-Body-*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0 auto;
+  padding: 0 auto;
+  width: 50%;
+  background-color: rgb(165, 226, 255);
+}
+
+main {
+  background-color: #035aa6;
+}
+
+/*# Header #*/
+h1 {
+  text-align: center;
+  text-shadow: 4px, 4px, 3px;
+  color: #2e78fb;
+  font-family: "Georgia", serif;
+  margin-top: 30px;
+  text-shadow: 2px 3px 1px #f4f82d;
+}
+
+.logo {
+  height: 150px;
+  width: auto;
+}
+
+#menu {
+  background-color: #f2d852;
+  border-radius: 5px;
+  width: 40%;
+  text-align: center;
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  margin: 5px auto;
+}
+
+#menu a {
+  text-decoration: none;
+  color: #a37b31;
+}
+
+#titre {
+  background-color: #72cef2;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+/*### Définition ###*/
+#definition {
+  background-color: #035aa6;
+  padding: 20px;
+}
+
+#definition img {
+  border-radius: 10px;
+  border-color: yellow;
+}
+
+.famille-dory {
+  border: 5px solid;
+  height: auto;
+  width: 500px;
+}
+
+.famille {
+  border: 2px solid;
+  height: auto;
+  width: 700px;
+}
+
+.definition {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  padding: 15px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+#noms {
+  margin-top: 20px;
+}
+
+li {
+  color: white;
+  list-style: disc;
+  margin: 10px;
+}
+
+/*### Description ###*/
+#description {
+  /* background-color: #9f5eff;*/
+  padding: 20px;
+}
+
+#description img {
+  border-radius: 10px;
+  border-color: yellow;
+  width: 80%;
+  height: auto;
+  margin: 10px;
+}
+
+#predateurs {
+  margin: 0 auto;
+}
+
+.images {
+  border: 5px solid;
+}
+
+.desc-suite {
+  margin: 5px;
+  text-align: center;
+}
+
+.anatomie {
+  border: 2px solid;
+  border-color: yellow;
+}
+
+/*### Lieu ###*/
+#lieux {
+  /*background-color: #cf68c5;*/
+  padding: 20px;
+}
+#carte p {
+  /*background-color: aqua;*/
+  padding: 10px;
+  text-align: center;
+}
+
+#lieux img {
+  border: 5px solid;
+  border-radius: 10px;
+  border-color: yellow;
+}
+
+.carte {
+  width: 90%;
+  height: auto;
+}
+
+.aquarium {
+  width: 90%;
+  height: auto;
+  margin: 10px;
+}
+
+/*# Retour #*/
+#retour {
+  background-color: #f2d852;
+  border-radius: 5px;
+  width: fit-content;
+  padding: 5px;
+  position: fixed;
+  bottom: 5%;
+  right: 22%;
+}
+
+/*# Footer #*/
+footer a {
+  color: black;
+}
+
+footer {
+  text-align: center;
+  background-color: #66b9da;
+  border-radius: 10px;
+}
+footer p {
+  color: black;
+}
+
+#liens {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: space-around;
+}
